@@ -1,0 +1,58 @@
+import React, { useEffect, useState } from "react";
+import Card from "../../../companents/CARD/CardBox";
+import "./GreatOffer.css";
+
+const GreatOffer = ({ wishlistItems, setWishlistItems, cartItems, setCartItems }) => {
+  const [products, setProducts] = useState([]);
+
+  useEffect(() => {
+    fetch("https://68fd030896f6ff19b9f6fa23.mockapi.io/api/v1/products/Kontaktaz")
+      .then((res) => res.json())
+      .then((data) => {
+        setProducts(data.slice(30, 40)); // yalnız 30-40 məhsulları göstərir
+      })
+      .catch((err) => console.error("Error fetching products:", err));
+  }, []);
+
+  const handleAddToCart = (product) => {
+    const exists = cartItems.find(item => item.id === product.id);
+    if (!exists) {
+      const updatedCart = [...cartItems, product];
+      setCartItems(updatedCart);
+      localStorage.setItem("cartItems", JSON.stringify(updatedCart));
+    }
+  };
+
+  const handleAddToWishlist = (product) => {
+    const exists = wishlistItems.find(item => item.id === product.id);
+    if (!exists) {
+      const updatedWishlist = [...wishlistItems, product];
+      setWishlistItems(updatedWishlist);
+      localStorage.setItem("wishlistItems", JSON.stringify(updatedWishlist));
+    }
+  };
+
+  return (
+    <section className="great-offer-section">
+      <h2 className="section-title">Super təkliflər</h2>
+
+      <div className="scroll-container">
+        {products.map((product) => (
+          <div key={product.id} className="card-wrapper">
+            <Card
+              image={product.image}
+              name={product.name}
+              nextPrice={product["next-price"]}
+              prevPrice={product["prev-price"]}
+              variant="wide"
+              onHeartClick={() => handleAddToWishlist(product)}
+              onCartClick={() => handleAddToCart(product)}
+            />
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+export default GreatOffer;

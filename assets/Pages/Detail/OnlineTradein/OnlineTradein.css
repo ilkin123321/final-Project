@@ -1,0 +1,224 @@
+
+
+.online-trade-section {
+  background-color: #f0f0f0; 
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.online-trade-h1-container {
+  width: 90%;
+  text-align: left; 
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.online-trade-h1-container h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.online-trade-content {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.content-item {
+  background-color: #fff;
+  border-radius: 10px;    
+  padding: 15px;
+  display: flex;
+  flex-direction: column; 
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.content-item img {
+  width: 100%;  
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.content-item span {
+  font-weight: bold;
+  color: #000;
+  font-size: 20px; 
+}
+
+.content-item p {
+  color: #777;
+  margin: 0;
+  line-height: 1.5;
+}
+
+
+.dot-line {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 8px; 
+}
+
+.dot-line span {
+  font-weight: bold;
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.dot-line p {
+  margin: 0;
+  color: #777;
+  line-height: 1.5;
+}
+
+
+
+
+@media (max-width: 1024px) {
+  .online-trade-section {
+    padding: 30px 0;
+  }
+
+  .online-trade-h1-container {
+    width: 95%;
+    text-align: center;
+  }
+
+  .online-trade-h1-container h1 {
+    font-size: 26px;
+  }
+
+  .online-trade-content {
+    width: 95%;
+  }
+
+  .content-item {
+    padding: 15px;
+  }
+
+  .content-item span {
+    font-size: 18px;
+  }
+
+  .content-item p {
+    font-size: 15px;
+  }
+
+  .content-item img {
+    height: 140px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .online-trade-h1-container h1 {
+    font-size: 22px;
+  }
+
+  .content-item {
+    padding: 12px;
+  }
+
+  .content-item span {
+    font-size: 16px;
+  }
+
+  .content-item p {
+    font-size: 14px;
+  }
+
+  .dot-line {
+    gap: 6px;
+  }
+
+  .dot-line span {
+    font-size: 18px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .online-trade-section {
+    padding: 20px 0;
+  }
+
+  .online-trade-h1-container {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+  }
+
+  .online-trade-h1-container h1 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .online-trade-content {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .content-item {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .content-item img {
+    height: 120px;
+  }
+
+  .content-item span {
+    font-size: 15px;
+  }
+
+  .content-item p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .dot-line span {
+    font-size: 16px;
+  }
+
+  .dot-line p {
+    font-size: 13px;
+  }
+}
+
+
+@media (max-width: 300px) {
+  .online-trade-section {
+    padding: 10px 0;
+  }
+
+  .online-trade-h1-container h1 {
+    font-size: 16px;
+  }
+
+  .content-item {
+    padding: 8px;
+  }
+
+  .content-item img {
+    height: 100px;
+  }
+
+  .content-item span {
+    font-size: 14px;
+  }
+
+  .content-item p {
+    font-size: 12px;
+  }
+
+  .dot-line span {
+    font-size: 14px;
+  }
+}

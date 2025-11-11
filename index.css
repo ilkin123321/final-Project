@@ -1,0 +1,6 @@
+
+::-webkit-scrollbar-thumb {
+  background-color: red;
+  border-radius: 5px;
+  border: 2px solid #f0f0f0;
+}

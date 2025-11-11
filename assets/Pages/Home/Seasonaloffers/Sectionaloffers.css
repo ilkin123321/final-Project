@@ -1,0 +1,133 @@
+.seasonal-offers-section {
+  padding: 20px;
+  background: #f8f8f8;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.scroll-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+  background: #ff7f50;
+  border-radius: 4px;
+}
+
+.card-wrapper {
+  flex: 0 0 auto;
+}
+
+/* 🟥 CARDBOX STYLING - vertical layout, responsive */
+.card-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 260px; /* desktop */
+  min-width: 220px; /* telefon minimum */
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 16px;
+  background: #fff;
+  text-align: center;
+}
+
+.card-box img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.card-name {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.card-price {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.card-price .prev-price {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.card-price .next-price {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: auto; /* həmişə aşağıya */
+  gap: 10px;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 900px) {
+  .card-box {
+    width: 220px;
+    padding: 14px;
+  }
+  .card-name {
+    font-size: 0.95rem;
+  }
+  .card-price .next-price {
+    font-size: 1rem;
+  }
+  .section-title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .card-box {
+    width: 180px;
+    padding: 12px;
+  }
+  .card-name {
+    font-size: 0.9rem;
+  }
+  .card-price .next-price {
+    font-size: 0.95rem;
+  }
+  .section-title {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 300px) {
+  .card-box {
+    width: 160px;
+    padding: 10px;
+  }
+  .card-name {
+    font-size: 0.85rem;
+  }
+  .card-price .next-price {
+    font-size: 0.9rem;
+  }
+  .section-title {
+    font-size: 16px;
+  }
+}

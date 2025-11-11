@@ -1,0 +1,183 @@
+.corporate-section {
+  background-color: #f0f0f0; 
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.corporate-header {
+  width: 90%; 
+  height: 70px; 
+  background-color: #ffffff; 
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  margin-bottom: 2rem; 
+}
+
+.corporate-header h1 {
+  color: #000; 
+  margin: 0;
+}
+
+.corporate-content-logos {
+  width: 90%;
+  background-color: #ffffff; 
+  border-radius: 10px; 
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; 
+}
+
+.corporate-text p {
+  color: #555; 
+  font-size: 16px;
+  margin-bottom: 1rem;
+}
+
+.corporate-text p::before {
+  content: "• ";
+  color: #000; 
+  font-weight: bold;
+}
+
+.corporate-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.corporate-logos img {
+  width: 110px; 
+  height: 110px; 
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.corporate-logos img:hover {
+  transform: scale(1.05);
+}
+
+
+
+
+@media (max-width: 1024px) {
+  .corporate-header {
+    height: auto;
+    justify-content: center;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .corporate-header h1 {
+    font-size: 22px;
+  }
+
+  .corporate-content-logos {
+    width: 95%;
+    padding: 1.2rem;
+  }
+
+  .corporate-text p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .corporate-logos {
+    gap: 2rem;
+  }
+
+  .corporate-logos img {
+    width: 95px;
+    height: 95px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .corporate-header h1 {
+    font-size: 20px;
+  }
+
+  .corporate-content-logos {
+    padding: 1rem;
+  }
+
+  .corporate-text p {
+    font-size: 14px;
+  }
+
+  .corporate-logos {
+    gap: 1.5rem;
+  }
+
+  .corporate-logos img {
+    width: 85px;
+    height: 85px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .corporate-section {
+    padding: 1rem;
+  }
+
+  .corporate-header {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .corporate-header h1 {
+    font-size: 18px;
+  }
+
+  .corporate-content-logos {
+    width: 100%;
+    padding: 0.8rem;
+  }
+
+  .corporate-text p {
+    font-size: 13px;
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+  }
+
+  .corporate-logos {
+    gap: 1rem;
+  }
+
+  .corporate-logos img {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+
+@media (max-width: 300px) {
+  .corporate-section {
+    padding: 0.7rem;
+  }
+
+  .corporate-header {
+    padding: 8px;
+  }
+
+  .corporate-header h1 {
+    font-size: 16px;
+  }
+
+  .corporate-text p {
+    font-size: 12px;
+  }
+
+  .corporate-logos img {
+    width: 60px;
+    height: 60px;
+  }
+}

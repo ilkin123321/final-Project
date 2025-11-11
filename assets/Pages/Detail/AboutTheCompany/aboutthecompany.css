@@ -1,0 +1,145 @@
+
+.about-section {
+  background-color: #f0f0f0; 
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-title-box {
+  background-color: white;
+  width: 90%;
+  height: 70px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.about-title-box h1 {
+  color: #000;
+  font-size: 28px;
+  margin: 0;
+}
+
+.about-content-box {
+  background-color: white;
+  width: 90%;
+  border-radius: 10px;
+  padding: 25px 35px;
+}
+
+.about-content-box p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.gray {
+  color: #555; 
+}
+
+.black {
+  color: #000; 
+  font-weight: bold;
+}
+
+.about-content-box a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.about-content-box a:hover {
+  text-decoration: underline;
+}
+
+
+
+@media (max-width: 1024px) {
+  .about-title-box {
+    width: 95%;
+    height: auto;
+    padding: 15px;
+  }
+
+  .about-title-box h1 {
+    font-size: 24px;
+  }
+
+  .about-content-box {
+    width: 95%;
+    padding: 20px 25px;
+    font-size: 16px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 20px;
+  }
+
+  .about-title-box {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .about-title-box h1 {
+    font-size: 22px;
+  }
+
+  .about-content-box {
+    width: 100%;
+    padding: 18px 20px;
+    font-size: 15px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .about-title-box {
+    width: 100%;
+    padding: 10px;
+    justify-content: center;
+  }
+
+  .about-title-box h1 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .about-content-box {
+    width: 100%;
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .about-content-box p {
+    margin-bottom: 10px;
+  }
+}
+
+
+@media (max-width: 300px) {
+  .about-section {
+    padding: 10px;
+  }
+
+  .about-title-box h1 {
+    font-size: 18px;
+  }
+
+  .about-content-box {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .about-content-box p {
+    margin-bottom: 8px;
+  }
+}

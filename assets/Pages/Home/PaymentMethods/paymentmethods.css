@@ -1,0 +1,13 @@
+.Pmethodscontainer{
+display: flex;
+ a{
+    width: 30%;
+height: 70px;
+background-color: white;
+border-radius: 10px;
+
+ }
+}
+body{
+    background-color: ;
+}

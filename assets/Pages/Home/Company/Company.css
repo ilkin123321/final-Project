@@ -1,0 +1,60 @@
+.carousel-container {
+  width: 90%;
+  height: 120px;
+  overflow-x: auto; /* scroll əlavə edildi */
+  overflow-y: hidden;
+  margin: 0 auto;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  background: #f8f8f8;
+  scroll-behavior: smooth;
+}
+
+/* scroll bar dizaynı */
+.carousel-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.carousel-container::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.carousel-container::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s linear;
+}
+
+.carousel-item {
+  flex: 0 0 auto;
+  margin-right: 20px;
+}
+
+/* Qutu dizaynı */
+.logo-box {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  height: 80px;
+  width: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.logo-box:hover {
+  transform: scale(1.05);
+}
+
+.logo-box img {
+  max-height: 50px;
+  max-width: 100px;
+  object-fit: contain;
+}

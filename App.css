@@ -1,0 +1,49 @@
+* {
+    list-style: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    cursor: default;
+    
+}
+
+button,a,.category-btn,.card,.card *{
+    cursor: pointer !important;
+}
+/* body{
+    background-color:rgb(152, 152, 160) ;
+} */
+/* Səhifənin scrollbar-ı üçün */
+body{
+    overflow: hidden;
+}
+
+
+
+
+
+  /* Chrome, Edge, Safari üçün */
+::-webkit-scrollbar {
+  width: 20px; /* scrollbar qalınlığı */
+}
+
+::-webkit-scrollbar-track {
+  background: #ac2222; /* scrollbar arxa fonu */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: red; /* əsas rəng (qırmızı) */
+  border-radius: 8px; /* kənarların yumşaqlığı */
+  border: 3px solid #f0f0f0; /* arxa fonla sərhəd */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: darkred; /* hover zamanı tünd qırmızı */
+}
+
+/* Firefox üçün */
+html {
+  scrollbar-width: auto; /* Firefox eni üçün (auto və ya thin də ola bilər) */
+  scrollbar-color: red #f0f0f0; /* (baş rəng, arxa fon) */
+}

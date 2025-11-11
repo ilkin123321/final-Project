@@ -1,0 +1,83 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 380px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 30px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.card-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-image {
+  margin-left: 20px;
+  flex-shrink: 0;
+}
+
+.card-image img {
+  width: 70px;
+  height: 70px; 
+  object-fit: cover; 
+  border-radius: 6px;
+}
+
+.prices .next-price {
+  color: red;
+  font-weight: bold;
+}
+
+.prices .prev-price {
+  text-decoration: line-through;
+  margin-left: 10px;
+  color: #888;
+}
+
+.bottom-actions {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 10px;
+}
+
+.wishlist-icon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.add-to-cart-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 5px 10px;
+  background-color: #ff0000;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #e60000;
+}
+
+.add-to-cart-btn .cart-icon {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1);
+}
